@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>Material Analog Clock</title>
+	<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<div class="container">
+		<div class="card">
+			<h1>Material Analog Clock</h1>
+			<div class="controls">
+				<button id="toggle-dark" class="chip" aria-pressed="false">Dark: Off</button>
+				<button id="toggle-sound" class="chip" aria-pressed="false">Sound: Off</button>
+				<button id="toggle-digital" class="chip" aria-pressed="false">Mode: Both</button>
+			</div>
+
+			<div class="clock" id="clock">
+				<div class="tick-numbers" id="ticks"></div>
+				<div class="hand hour" id="hour"></div>
+				<div class="hand minute" id="minute"></div>
+				<div class="hand second" id="second"></div>
+				<div class="center-dot"></div>
+			</div>
+			<div class="digital" id="digital">--:--:--</div>
+		</div>
+	</div>
+
+	<script src="script.js"></script>
+</body>
+</html>
